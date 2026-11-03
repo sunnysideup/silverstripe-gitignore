@@ -41,8 +41,8 @@ class AddGitIgnore implements Flushable
 
                 file_put_contents($targetPath, $newContent);
             }
-        } else {
-            user_error('This module (sunnysideup/gitignore) should only be included as a dev dependency.', E_USER_ERROR);
         }
+
+        // not in dev mode: this module is a dev dependency, so quietly do nothing (a fatal error here would break ?flush=1 on live).
     }
 }
