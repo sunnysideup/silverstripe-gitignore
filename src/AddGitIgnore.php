@@ -2,7 +2,6 @@
 
 namespace Sunnysideup\GitIgnore;
 
-use RuntimeException;
 use SilverStripe\Control\Director;
 use SilverStripe\Core\Flushable;
 
@@ -42,8 +41,8 @@ class AddGitIgnore implements Flushable
 
                 file_put_contents($targetPath, $newContent);
             }
-        } else {
-            throw new RuntimeException('This module (sunnysideup/gitignore) should only be included as a dev dependency.');
         }
+
+        // not in dev mode: this module is a dev dependency, so quietly do nothing (a fatal error here would break ?flush=1 on live).
     }
 }
