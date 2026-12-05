@@ -8,11 +8,17 @@
 [![License](https://poser.pugx.org/sunnysideup/gitignore/license)](https://packagist.org/packages/sunnysideup/gitignore)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/gitignore/d/monthly)](https://packagist.org/packages/sunnysideup/gitignore)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/gitignore/classes.xhtml)
+Just run:
+
+```shell
+sake dev flush=1
+```
+
+From the command line and your .gitignore file will be fixed up.
+
+You can still add your own details as you see fit.
 
 ## Requirements
 
